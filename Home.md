@@ -9,7 +9,7 @@ You must first record the uqm-crossbuilder ISO to a blank CD.
 3. Record the ISO image to a blank CD. The ISO Recorder website has a good tutorial for this: <http://isorecorder.alexfeinman.com/HowTo.htm>
 
 ## Windows 7
-1. Download the uqm-crossbuilder ISO image from the [Downloads] page.
+1. Download the uqm-crossbuilder ISO image from the [Downloads](https://github.com/oldlaptop/uqm-crossbuilder/downloads) page.
 2. Use Windows 7's built in ISO recording ability to record the image to a blank CD. Microsoft gives instructions on this here: <http://windows.microsoft.com/en-US/windows7/Burn-a-CD-or-DVD-from-an-ISO-file>
 
 Now you can reboot your computer with the CD in your drive. Hopefully you boot from the CD and get a nice boot menu, from which you can choose either 'Live 486' or 'Live 486 (failsafe)'. It is recommended to choose 'Live 486' unless this option causes serious problems.
