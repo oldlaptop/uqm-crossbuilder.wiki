@@ -3,9 +3,9 @@ Sometimes you won't have a USB stick handy to copy your newly build UQM .exe to.
 # Setting up VirtualBox for net copying
 1. Start up the VirtualBox VM manager.
 2. Go to the settings for your uqm-crossbuilder vm:
-(!)[Screenshot of VirtualBox VM manager showing the configuration of a uqm-crossbuilder machine](http://plantmonster.homeip.net/~oldlaptop/uqm-build-appliances/screenshots/virtualbox-netconf-1.png)
+![Screenshot of VirtualBox VM manager showing the configuration of a uqm-crossbuilder machine](http://plantmonster.homeip.net/~oldlaptop/uqm-build-appliances/screenshots/virtualbox-netconf-1.png)
 3. Under the Network section, change Connection Method to 'Bridged adapter':
-(!)[Screenshot of VirtualBox network configuration](http://plantmonster.homeip.net/~oldlaptop/uqm-build-appliances/screenshots/virtualbox-netconf-2.png)
+![Screenshot of VirtualBox network configuration](http://plantmonster.homeip.net/~oldlaptop/uqm-build-appliances/screenshots/virtualbox-netconf-2.png)
 
 # Using SFTP
 
