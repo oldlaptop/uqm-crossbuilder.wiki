@@ -5,14 +5,14 @@ Welcome to the uqm-crossbuilder wiki!
 You must first record the uqm-crossbuilder ISO to a blank CD or set up a Virtual Machine.
 
 ## Virtual Machine method
-1. Download the uqm-crossbuilder ISO image from the [Downloads] page.
+1. Download the uqm-crossbuilder ISO image from the [Downloads](https://github.com/oldlaptop/uqm-crossbuilder/downloads) page.
 2. Install Oracle VirtualBox from <https://www.virtualbox.org/> or on Linux via a package manager. The package is called "virtualbox"
 3. Create a new Virtual Machine. You don't have to give it any other specs than assign some memory. 1024MB ought to be enough.
 4. Start the Virtual Machine and give it the uqm-crossbuilder ISO image when asked
 5. Follow the instructions below
 
 ## Windows XP/Vista CD method
-1. Download the uqm-crossbuilder ISO image from the [Downloads] page.
+1. Download the uqm-crossbuilder ISO image from the [Downloads](https://github.com/oldlaptop/uqm-crossbuilder/downloads) page.
 2. Download and install ISO Recorder: <http://isorecorder.alexfeinman.com/isorecorder.htm>
 3. Record the ISO image to a blank CD. The ISO Recorder website has a good tutorial for this: <http://isorecorder.alexfeinman.com/HowTo.htm>
 
