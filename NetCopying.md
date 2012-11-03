@@ -40,7 +40,7 @@ Sometimes you won't have a USB stick handy to copy your newly build UQM .exe to.
 
 3. On the machine you want to transfer to, bring up a command prompt and connect to uqm-crossbuilder. You should use a command something like this:
 
-	sftp user@[INSERT UQM-CROSSBUILDER IP HERE]
+		$ sftp user@[INSERT UQM-CROSSBUILDER IP HERE]
 
 4. You will now be prompted for a password. This is 'live' unless you changed it.
 
