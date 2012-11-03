@@ -19,7 +19,7 @@ Sometimes you won't have a USB stick handy to copy your newly build UQM .exe to.
 	          TX packets:142 errors:0 dropped:0 overruns:0 carrier:0
 	          collisions:0 txqueuelen:1000 
 	          RX bytes:125328 (122.3 KiB)  TX bytes:15380 (15.0 KiB)
-
+	
 	lo        Link encap:Local Loopback  
 	          inet addr:127.0.0.1  Mask:255.0.0.0
 	          inet6 addr: ::1/128 Scope:Host
