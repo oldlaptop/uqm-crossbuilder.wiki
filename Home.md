@@ -9,7 +9,7 @@ You must first record the uqm-crossbuilder ISO to a blank CD or set up a Virtual
 2. Install Oracle VirtualBox <https://www.virtualbox.org/>
 3. Create a new Virtual Machine: Linux Debian 32-bit, at least 1024MB memory, no hard drive required
 4. Start the Virtual Machine and give it the uqm-crossbuilder ISO image when asked
-5. Follow the CD instructions below
+5. Follow the instructions below
 
 ## Windows XP/Vista CD method
 1. Download the uqm-crossbuilder ISO image from the [Downloads] page.
