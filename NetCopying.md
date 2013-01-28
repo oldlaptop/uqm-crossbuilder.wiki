@@ -11,7 +11,7 @@ Sometimes you won't have a USB stick handy to copy a UQM mod's source over to uq
 ![Screenshot of VirtualBox network configuration](http://plantmonster.homeip.net/~oldlaptop/uqm-build-appliances/screenshots/virtualbox-netconf-2.png)
 
 ## Finding out what uqm-crossbuilder's IP address is
-On some networks you will be able to use the uqm-crossbuiler machine's **host name**, currently 'debian' by default, to connect to it. This will not always work, however, so you may need to use the machine's plain IP address. You can find this out by running `sudo ifconfig` on the uqm-crossbuilder machine, which should print out something like the following:
+On some networks you will be able to use the uqm-crossbuiler machine's **host name**, currently 'uqm-crossbuilder' by default, to connect to it. This will not always work, however, so you may need to use the machine's plain IP address. You can find this out by running `sudo ifconfig` on the uqm-crossbuilder machine, which should print out something like the following:
 
 	eth0      Link encap:Ethernet  HWaddr 08:00:27:09:05:4c  
 	          inet addr:192.168.1.36  Bcast:192.168.1.255  Mask:255.255.255.0
