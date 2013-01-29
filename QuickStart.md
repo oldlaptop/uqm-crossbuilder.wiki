@@ -1,4 +1,4 @@
-You must first record the uqm-crossbuilder ISO to a blank CD or or set up a [Virtual Machine][VirtualMachines].
+You must first record the uqm-crossbuilder ISO to a blank CD or or set up a [Virtual Machine](VirtualMachines).
 
 ## Windows XP/Vista
 1. Download the uqm-crossbuilder ISO image from the [Downloads](https://github.com/oldlaptop/uqm-crossbuilder/downloads) page.
