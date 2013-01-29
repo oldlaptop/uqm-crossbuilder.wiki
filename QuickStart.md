@@ -1,16 +1,16 @@
 You must first record the uqm-crossbuilder ISO to a blank CD or or set up a [Virtual Machine](VirtualMachines).
 
 ## Windows XP/Vista
-1. Download the uqm-crossbuilder ISO image from the [Downloads](https://github.com/oldlaptop/uqm-crossbuilder/downloads) page.
+1. Download the uqm-crossbuilder ISO image from the [Downloads](https://sourceforge.net/projects/oldlaptop.u/files/uqm-crossbuilder/) page.
 2. Download and install ISO Recorder: <http://isorecorder.alexfeinman.com/isorecorder.htm>
 3. Record the ISO image to a blank CD. The ISO Recorder website has a good tutorial for this: <http://isorecorder.alexfeinman.com/HowTo.htm>
 
 ## Windows 7
-1. Download the uqm-crossbuilder ISO image from the [Downloads](https://github.com/oldlaptop/uqm-crossbuilder/downloads) page.
+1. Download the uqm-crossbuilder ISO image from the [Downloads](https://sourceforge.net/projects/oldlaptop.u/files/uqm-crossbuilder/) page.
 2. Use Windows 7's built in ISO recording ability to record the image to a blank CD. Microsoft gives instructions on this here: <http://windows.microsoft.com/en-US/windows7/Burn-a-CD-or-DVD-from-an-ISO-file>
 
 ## Linux
-1. Download the uqm-crossbuilder ISO image from the [Downloads](https://github.com/oldlaptop/uqm-crossbuilder/downloads) page.
+1. Download the uqm-crossbuilder ISO image from the [Downloads](https://sourceforge.net/projects/oldlaptop.u/files/uqm-crossbuilder/) page.
 2. Install wodim through your distribution's package manager.
 3. Now you can burn the image from commandline: `wodim [name.of.ISO.here]
 
@@ -42,4 +42,4 @@ You are now ready to build UQM! Try this command to start:
 
 Once it's all finished, you will need to copy the .exe file you just made to a USB disk, or your computer's hard drive. A good tutorial on how to mount a USB drive, ready to copy files, is available here: <http://linuxcommando.blogspot.com/2007/12/how-to-mount-usb-flash-drive-from.html>
 
-You will now be able to try and run your executable. If it does not work the first time, follow the instructions about [DLLs].
+You will now be able to try and run your executable. If it does not work the first time, follow the instructions about [DLLs](DLLs).
