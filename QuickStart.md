@@ -20,7 +20,7 @@ If your computer does not boot from the CD, you probably need to alter your BIOS
 
 Once you have booted from the CD, you should get a Linux command prompt. Your home directory contains these files (you can see them with the ls command):
 
-	cross-build.sh  uqm-0.7.0-source.tgz  uqm-win-alterations.patch  uqm-win-alterations.patch~
+	cross-build.sh  uqm-0.7.0-source.tgz  uqm-win-alterations.patch
 
 As you can see, we provide you with a copy of the UQM source code right out of the box. All you have to do is compile it!
 
