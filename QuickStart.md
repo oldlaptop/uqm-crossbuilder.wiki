@@ -18,7 +18,17 @@ Now you can reboot your computer with the CD in your drive. Hopefully you boot f
 
 If your computer does not boot from the CD, you probably need to alter your BIOS settings. A good tutorial for this is available here: <https://help.ubuntu.com/community/BootFromCD>
 
-Once you have booted from the CD, you should get a Linux command prompt. Your home directory contains these files (you can see them with the ls command):
+Once you have booted from the CD, you should get a login prompt:
+
+	Debian GNU/Linux 9 uqm-crossbuilder tty1
+	
+	uqm-crossbuilder login:
+
+You should log in now; by default, the username is 'fwiffo', and the password is 'live'. Once you do, you should get a Linux command prompt:
+
+	fwiffo@uqm-crossbuilder:~$
+
+Your home directory contains these files (you can see them with the ls command):
 
 	cross-build.sh  uqm-0.7.0-source.tgz  uqm-win-alterations.patch
 
